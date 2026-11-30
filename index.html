@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trushna Kundale | Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Trushna Kundale, full-stack developer with an AI & ML foundation. Open to remote internships and entry-level roles.">
+<meta name="theme-color" content="#0F172E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172E'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' text-anchor='middle' fill='%238A97FF'%3ETK%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Trushna Kundale | Full-Stack Developer">
+<meta property="og:description" content="Full-stack developer with an AI & ML foundation. Open to remote internships and entry-level roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="curtain" id="curtain" aria-hidden="true"><div><span>TK</span><b></b></div></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="orbs" aria-hidden="true"><i></i><i></i></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a class="skip" href="#about">Skip to content</a>
+<div class="progress" id="bar"></div>
+<div class="spot" id="spot" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Trushna Kundale</a>
+    <nav aria-label="Main">
+      <ul>
+        <li class="hide-sm"><a class="link" href="#about">About</a></li>
+        <li class="hide-sm"><a class="link" href="#projects">Projects</a></li>
+        <li class="hide-sm"><a class="link" href="#skills">Skills</a></li>
+        <li class="hide-sm"><a class="link" href="#path">Path</a></li>
+        <li class="hide-sm"><a class="link" href="#certificates">Certificates</a></li>
+        <li class="hide-sm"><a class="link" href="#resume">Resume</a></li>
+        <li class="contact-li"><a class="btn solid" href="#contact">Contact</a></li>
+        <li>
+          <button class="theme" id="theme" type="button" aria-label="Switch between dark and light theme">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+        </li>
+        <li class="menu-li">
+          <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span class="bars"></span></button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#path">Path</a><a href="#certificates">Certificates</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+</nav>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <div class="aurora" aria-hidden="true"><i></i><i></i></div>
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="intro-col">
+        <span class="status"><i></i>Open to remote internships and entry-level roles</span>
+        <h1 class="name" id="name" aria-label="Trushna Kundale">
+          <span class="word" data-text="Trushna"></span>
+          <span class="word" data-text="Kundale"></span>
+        </h1>
+        <p class="role"><span class="sr-only">Full-stack developer, AI and ML student, IT trainer</span><span id="role" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lede">I build web apps, Android apps and AI-powered tools, and I teach programming full-time as an IT trainer.</p>
+        <div class="cta">
+          <a class="btn solid" href="#projects">View projects</a>
+          <!-- Put your resume in the same folder and name it resume.pdf -->
+          <a class="btn ghost" href="assets/resume.pdf" download="Trushna-Kundale-Resume.pdf">Download resume</a>
+        </div>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="photo" id="photo">
+          <div class="mono" aria-hidden="true">TK</div>
+          <!-- Portrait: assets/photo.webp (cut-out on transparent background) -->
+          <img src="assets/photo.webp" alt="Portrait of Trushna Kundale" onload="this.previousElementSibling.remove()" onerror="this.remove()">
+          <span class="glare"></span>
+        </div>
+        <span class="chip c1">AI &amp; ML</span>
+        <span class="chip c2">Full-stack</span>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span>Scroll</span><span class="line"></span></a>
+  </div>
+
+  <!-- TECH MARQUEE -->
+  <div class="marquee vmarquee" data-v=".5" aria-label="Technologies I work with">
+    <ul class="track">
+      <li>Python</li><li>Flask</li><li>JavaScript</li><li>React</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>Kotlin</li><li>Jetpack Compose</li><li>Android</li><li>Generative AI</li><li>NLP</li><li>Git and GitHub</li>
+      <li aria-hidden="true">Python</li><li aria-hidden="true">Flask</li><li aria-hidden="true">JavaScript</li><li aria-hidden="true">React</li><li aria-hidden="true">HTML5</li><li aria-hidden="true">CSS3</li><li aria-hidden="true">Bootstrap</li><li aria-hidden="true">Kotlin</li><li aria-hidden="true">Jetpack Compose</li><li aria-hidden="true">Android</li><li aria-hidden="true">Generative AI</li><li aria-hidden="true">NLP</li><li aria-hidden="true">Git and GitHub</li>
+    </ul>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap split">
+      <h2 class="reveal">About</h2>
+      <div class="prose reveal" style="--d:.1s">
+        <p>I'm a B.Tech student in Computer Science (AI &amp; ML) at Hi-Tech Institute of Engineering and Technology in Chhatrapati Sambhajinagar, with a Professional Diploma in Full-Stack Web Development.</p>
+        <p>I work full-time as an IT trainer at Smartpacey Institute of Technology, teaching Python, HTML, CSS, JavaScript and Android concepts. That daily practice of explaining things clearly shapes how I build: clear structure, readable code, and interfaces that explain themselves. Outside work I build AI-powered apps and took part in the DUHacks 5.0 national hackathon.</p>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.Tech CSE (AI &amp; ML), expected 2027</dd></div>
+          <div><dt>Experience</dt><dd>IT Trainer, full-time since 2025</dd></div>
+          <div><dt>Certification</dt><dd>Full-Stack Web Development, A++ grade</dd></div>
+          <div><dt>Based in</dt><dd>Chhatrapati Sambhajinagar, India</dd></div>
+          <div><dt>Looking for</dt><dd>Remote internships, entry-level roles</dd></div>
+        </dl>
+        <div class="stats" aria-label="Highlights">
+          <div><b data-count="6">6</b><span>Projects built</span></div>
+          <div><b data-count="8">8</b><span>Certificates earned</span></div>
+          <div><b data-count="2">2</b><span>Hackathons</span></div>
+          <div><b data-count="97" data-suffix="%">97%</b><span>Full-Stack course score</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="wrap split">
+      <h2 class="reveal">Projects</h2>
+      <div class="reveal" style="--d:.1s">
+        <!-- Projects come from github.com/trushnakundale-boop. Edit text, tags or links here. -->
+        <div class="project">
+          <button type="button" aria-expanded="true" aria-controls="p1">
+            <span class="p-title">WishCraft AI<span class="p-sub">AI-powered greeting cards for every celebration</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel open" id="p1" role="region"><div><div class="inner">
+            <p>A greeting card generator for birthdays, anniversaries and other celebrations, powered by the Claude AI API. The interface is built with plain HTML, CSS and JavaScript.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Claude AI API</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/wishcraft-ai" target="_blank" rel="noopener">See the code on GitHub</a></div>
+          </div></div></div>
+        </div>
+        <div class="project">
+          <button type="button" aria-expanded="false" aria-controls="p2">
+            <span class="p-title">RapidAid<span class="p-sub">One-tap emergency SOS app for Android</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel" id="p2" role="region"><div><div class="inner">
+            <p>An Android app that lets someone trigger an SOS with one tap, with shortcuts to call or message an emergency contact. Built in a 36-hour national hackathon (DUHacks 5.0) in a team of four, where I led UI/UX and the presentation.</p>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Android Studio</li><li>Gradle</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/RAPID-AID" target="_blank" rel="noopener">See the code on GitHub</a><a class="text-link" href="https://youtube.com/shorts/lNuvnKJHsMc" target="_blank" rel="noopener">Watch the demo video</a></div>
+          </div></div></div>
+        </div>
+        <div class="project">
+          <button type="button" aria-expanded="false" aria-controls="p3">
+            <span class="p-title">AI Language Translator<span class="p-sub">Multi-language translation with a clean interface</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel" id="p3" role="region"><div><div class="inner">
+            <p>Built as a CodeAlpha internship project. A Flask web app that detects and translates languages using the Googletrans API, with dark and light mode, a copy button and a loading animation.</p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>Googletrans API</li><li>JavaScript</li><li>HTML and CSS</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/Ai-translator-flask" target="_blank" rel="noopener">See the code on GitHub</a></div>
+          </div></div></div>
+        </div>
+        <div class="project">
+          <button type="button" aria-expanded="false" aria-controls="p4">
+            <span class="p-title">Student Management System<span class="p-sub">Console app for managing student records</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel" id="p4" role="region"><div><div class="inner">
+            <p>A menu-driven Python program to add, view, search by roll number and delete student records. Data is saved to a file, so it stays between runs.</p>
+            <ul class="tags"><li>Python</li><li>File handling</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/STUDENT_MANAGEMENT_SYSTEM" target="_blank" rel="noopener">See the code on GitHub</a></div>
+          </div></div></div>
+        </div>
+        <div class="project">
+          <button type="button" aria-expanded="false" aria-controls="p5">
+            <span class="p-title">AI Student Management System<span class="p-sub">The same idea, with AI integration</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel" id="p5" role="region"><div><div class="inner">
+            <p>An enhanced version of the Student Management System that adds AI capabilities for smarter record management.</p>
+            <ul class="tags"><li>Python</li><li>AI integration</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/AI-Student_Management_" target="_blank" rel="noopener">See the code on GitHub</a></div>
+          </div></div></div>
+        </div>
+        <div class="project">
+          <button type="button" aria-expanded="false" aria-controls="p6">
+            <span class="p-title">JavaScript Calculator<span class="p-sub">Responsive calculator built for CodeAlpha</span></span>
+            <span class="plus" aria-hidden="true"></span>
+          </button>
+          <div class="panel" id="p6" role="region"><div><div class="inner">
+            <p>A fully working, responsive calculator with all basic arithmetic operations, built as a CodeAlpha internship assignment using DOM manipulation.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <div class="p-links"><a class="text-link" href="https://github.com/trushnakundale-boop/CodeAlpha_Calculator" target="_blank" rel="noopener">See the code on GitHub</a></div>
+          </div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap split">
+      <h2 class="reveal">Skills</h2>
+      <div class="skills">
+        <div class="reveal" style="--d:.1s">
+          <h3>Languages</h3>
+          <p class="level">What I write most</p>
+          <ul><li>Python</li><li>JavaScript (ES6+)</li><li>Kotlin</li><li>HTML5 and CSS3</li></ul>
+        </div>
+        <div class="reveal" style="--d:.2s">
+          <h3>Frameworks and mobile</h3>
+          <p class="level">Used in projects</p>
+          <ul><li>Flask</li><li>Bootstrap</li><li>Android with Jetpack Compose</li><li>React (basics, still growing)</li></ul>
+        </div>
+        <div class="reveal" style="--d:.3s">
+          <h3>AI and emerging tech</h3>
+          <p class="level">Applied in projects</p>
+          <ul><li>Generative AI</li><li>NLP and neural machine translation</li><li>AI API integration</li></ul>
+        </div>
+        <div class="reveal" style="--d:.4s">
+          <h3>Tools</h3>
+          <p class="level">Daily workflow</p>
+          <ul><li>Git and GitHub</li><li>VS Code</li><li>Android Studio</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section id="path">
+    <div class="wrap split">
+      <h2 class="reveal">Path</h2>
+      <ol class="timeline">
+        <li class="now reveal" style="--d:.1s">
+          <h3>IT Trainer (Full-Time)</h3>
+          <div class="where">Smartpacey Institute of Technology. 2025 to present</div>
+          <p>Teaches programming, web development and IT fundamentals to students of different skill levels, and mentors them through real projects.</p>
+        </li>
+        <li class="now reveal" style="--d:.2s">
+          <h3>B.Tech, Computer Science (AI &amp; ML)</h3>
+          <div class="where">Hi-Tech Institute of Engineering and Technology, DBATU. 2023 to 2027 (expected)</div>
+          <p>Core computer science with a specialisation in artificial intelligence and machine learning.</p>
+        </li>
+        <li class="reveal" style="--d:.3s">
+          <h3>Innovate Bharat Hackathon 2026</h3>
+          <div class="where">Sharda University. April 2026</div>
+          <p>Took part as a team member of Traffic Titans in the Social Impact and Smart India Solutions track.</p>
+        </li>
+        <li class="reveal" style="--d:.4s">
+          <h3>CodeAlpha Virtual Internship, AI</h3>
+          <div class="where">March to April 2026</div>
+          <p>One-month artificial intelligence internship. Projects included an AI language translator and a JavaScript calculator.</p>
+        </li>
+        <li class="reveal" style="--d:.5s">
+          <h3>DUHacks 5.0 Hackathon</h3>
+          <div class="where">GDG DDU. January 2026</div>
+          <p>36-hour national hackathon. Built the RapidAid SOS app in a team of four and led UI/UX and the presentation.</p>
+        </li>
+        <li class="reveal" style="--d:.6s">
+          <h3>Full-Stack Web Development</h3>
+          <div class="where">Smartpacey Institute, Bajajnagar. Completed September 2025</div>
+          <p>12-month course, passed with 97% and an A++ grade. Front end, back end and databases, practised by building complete projects.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Certificates</h2>
+        <p class="sec-sub">Courses, internship and hackathons. Select any certificate to view it full size.</p>
+      </div>
+      <div class="filters reveal" role="group" aria-label="Filter certificates" style="--d:.1s">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="course" aria-pressed="false">Course</button>
+        <button type="button" data-filter="internship" aria-pressed="false">Internship</button>
+        <button type="button" data-filter="hackathon" aria-pressed="false">Hackathons</button>
+        <button type="button" data-filter="learning" aria-pressed="false">Workshops and quizzes</button>
+      </div>
+      <div class="cert-grid">
+        <button type="button" class="cert-card glow reveal portrait" style="--d:0.00s" data-cat="course" data-title="Full Stack Web Development" data-desc="12-month course, passed with 97% and an A++ grade. Smartpacey Institute, Bajajnagar. September 2025.">
+          <span class="cc-thumb"><img src="assets/certificates/full-stack.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Course</span>
+            <span class="cc-title">Full Stack Web Development</span>
+            <span class="cc-meta">Smartpacey Institute, Bajajnagar. September 2025</span>
+            <span class="cc-badge">97% and A++ grade</span>
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.06s" data-cat="internship" data-title="CodeAlpha Virtual Internship, AI" data-desc="Completion certificate for the Artificial Intelligence virtual internship. 10 March to 10 April 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/codealpha-ai.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Internship</span>
+            <span class="cc-title">CodeAlpha Virtual Internship, AI</span>
+            <span class="cc-meta">10 March to 10 April 2026</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.12s" data-cat="hackathon" data-title="DUHacks 5.0 Hackathon" data-desc="Certificate of appreciation for a 36-hour national level hackathon. GDG DDU. 24 to 25 January 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/duhacks.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Hackathon</span>
+            <span class="cc-title">DUHacks 5.0 Hackathon</span>
+            <span class="cc-meta">GDG DDU. 24 to 25 January 2026</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.18s" data-cat="hackathon" data-title="Innovate Bharat Hackathon 2026" data-desc="Participation certificate. Team Traffic Titans, Social Impact and Smart India Solutions theme. Sharda University. 10 to 11 April 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/innovate-bharat.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Hackathon</span>
+            <span class="cc-title">Innovate Bharat Hackathon 2026</span>
+            <span class="cc-meta">Sharda University. 10 to 11 April 2026</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal portrait" style="--d:0.24s" data-cat="learning" data-title="Generative AI Live Workshop" data-desc="Completion certificate for a 3-hour EAG-AI workshop on Gen-AI and AI workflows. Virality School.">
+          <span class="cc-thumb"><img src="assets/certificates/genai-workshop.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Workshop</span>
+            <span class="cc-title">Generative AI Live Workshop</span>
+            <span class="cc-meta">Virality School</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.30s" data-cat="learning" data-title="QuizOff 2026, India's Biggest AI Quiz" data-desc="Participation certificate. CampusCrew on Unstop. 19 July 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/quizoff-ai.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Quiz</span>
+            <span class="cc-title">QuizOff 2026, India's Biggest AI Quiz</span>
+            <span class="cc-meta">CampusCrew on Unstop. 19 July 2026</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.36s" data-cat="learning" data-title="Internship Common Aptitude Test" data-desc="Participation certificate. ICAT. 20 July 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/icat.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Quiz</span>
+            <span class="cc-title">Internship Common Aptitude Test</span>
+            <span class="cc-meta">ICAT. 20 July 2026</span>
+            
+          </span>
+        </button>
+        <button type="button" class="cert-card glow reveal" style="--d:0.40s" data-cat="learning" data-title="Commonwealth Games 2030 Quiz" data-desc="Participation certificate. MYBharat, Ministry of Youth Affairs and Sports. 16 May 2026.">
+          <span class="cc-thumb"><img src="assets/certificates/commonwealth-quiz.jpg" alt="" loading="lazy"></span>
+          <span class="cc-body">
+            <span class="cc-tag">Quiz</span>
+            <span class="cc-title">Commonwealth Games 2030 Quiz</span>
+            <span class="cc-meta">MYBharat, Ministry of Youth Affairs and Sports. 16 May 2026</span>
+            
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="wrap split">
+      <h2 class="reveal">Resume</h2>
+      <div class="resume-box glow reveal" style="--d:.1s">
+        <p>My education, experience, skills, projects and certifications in one document.</p>
+        <div class="cta">
+          <a class="btn solid" href="assets/resume.pdf" download="Trushna-Kundale-Resume.pdf">Download PDF</a>
+          <a class="btn ghost" href="assets/resume.pdf" target="_blank" rel="noopener">View online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <h2>Let's build something together.</h2>
+        <p class="intro">I'm looking for a remote internship or entry-level role where I can ship real features and keep learning. Send a message and I'll reply soon.</p>
+        <div class="cta">
+          <a class="btn ghost" href="https://github.com/trushnakundale-boop" target="_blank" rel="noopener">GitHub</a>
+          <button class="btn solid" type="button" id="copyEmail">Copy email</button>
+          <a class="btn ghost" href="https://www.linkedin.com/in/trushna-kundale-7b0637309" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <form id="contactForm" class="reveal" style="--d:.15s" novalidate>
+        <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+        <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button class="btn solid" type="submit">Send message</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+  <div class="band vmarquee" data-v="1" data-dir="-1" aria-hidden="true">
+    <div class="track"><span class="band-item">Open to work</span><span class="band-item fill">Full-stack</span><span class="band-item">AI and ML</span><span class="band-item fill">Let's build together</span><span class="band-item">Open to work</span><span class="band-item fill">Full-stack</span><span class="band-item">AI and ML</span><span class="band-item fill">Let's build together</span></div>
+  </div>
+</main>
+
+<dialog id="certDialog" aria-label="Certificate preview">
+  <div class="dlg-body">
+    <button type="button" class="dlg-close" aria-label="Close preview">&times;</button>
+    <img id="dlgImg" alt="">
+    <p id="dlgMsg"></p>
+    <div class="dlg-bar">
+      <button type="button" class="dlg-nav" id="dlgPrev" aria-label="Previous certificate">&lsaquo;</button>
+      <div class="dlg-cap"><strong id="dlgTitle"></strong><span id="dlgDesc"></span></div>
+      <span id="dlgCount"></span>
+      <button type="button" class="dlg-nav" id="dlgNext" aria-label="Next certificate">&rsaquo;</button>
+    </div>
+  </div>
+</dialog>
+
+<button type="button" class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-bg" cx="24" cy="24" r="21"/><circle class="ring" cx="24" cy="24" r="21"/></svg>
+  <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <a class="brand" href="#top">Trushna Kundale</a>
+        <p>Full-stack developer with an AI &amp; ML foundation, based in Chhatrapati Sambhajinagar, India.</p>
+        <span class="status"><i></i>Open to remote internships and entry-level roles</span>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#path">Path</a></li>
+          <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#resume">Resume</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Connect</h3>
+        <ul>
+          <li><a href="mailto:trushna.kundale@gmail.com">trushna.kundale@gmail.com</a></li>
+          <li><a href="https://github.com/trushnakundale-boop" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/trushna-kundale-7b0637309" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="assets/resume.pdf" download="Trushna-Kundale-Resume.pdf">Download resume</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-mark" aria-hidden="true">Trushna Kundale</div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Trushna Kundale. Built by hand with HTML, CSS and JavaScript.</span>
+      <span id="clock"></span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
